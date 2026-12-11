@@ -1,8 +1,10 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
     int temperature = 22;
     bool niceWeather = temperature >= 18 && temperature <= 28;
-    std::cout << std::boolalpha << "Is it comfortable outside? " << niceWeather << std::endl;
+    cout << boolalpha << "Is it comfortable outside? " << niceWeather << endl;
     return 0;
 }
+

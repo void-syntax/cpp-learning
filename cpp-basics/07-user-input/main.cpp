@@ -1,10 +1,12 @@
 ﻿#include <iostream>
 #include <string>
+using namespace std;
 
 int main() {
-    std::string name;
-    std::cout << "What is your name? ";
-    std::getline(std::cin, name);
-    std::cout << "Hello, " << name << "!" << std::endl;
+    string name;
+    cout << "What is your name? ";
+    getline(cin, name);
+    cout << "Hello, " << name << "!" << endl;
     return 0;
 }
+

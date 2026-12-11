@@ -1,13 +1,15 @@
 ﻿#include <iostream>
 #include <string>
+using namespace std;
 
 int main() {
     int books = 5;
     double price = 12.50;
     char shelf = 'A';
     bool available = true;
-    std::string title = "C++ Basics";
-    std::cout << title << ": " << books << " books, $" << price
-              << ", shelf " << shelf << ", available: " << available << std::endl;
+    string title = "C++ Basics";
+    cout << title << ": " << books << " books, $" << price
+              << ", shelf " << shelf << ", available: " << available << endl;
     return 0;
 }
+

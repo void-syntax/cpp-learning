@@ -1,11 +1,13 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
     int score = 76;
     if (score >= 60) {
-        std::cout << "You passed." << std::endl;
+        cout << "You passed." << endl;
     } else {
-        std::cout << "Try again." << std::endl;
+        cout << "Try again." << endl;
     }
     return 0;
 }
+

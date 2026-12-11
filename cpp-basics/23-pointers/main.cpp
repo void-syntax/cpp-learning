@@ -1,9 +1,11 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
     int number = 42;
     int* numberAddress = &number;
-    std::cout << "Value: " << *numberAddress << std::endl;
-    std::cout << "Address stored by the pointer: " << numberAddress << std::endl;
+    cout << "Value: " << *numberAddress << endl;
+    cout << "Address stored by the pointer: " << numberAddress << endl;
     return 0;
 }
+

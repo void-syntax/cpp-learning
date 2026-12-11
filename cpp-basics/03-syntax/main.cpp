@@ -1,8 +1,10 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
     int apples = 4;
     int oranges = 3;
-    std::cout << "Total fruit: " << apples + oranges << std::endl;
+    cout << "Total fruit: " << apples + oranges << endl;
     return 0;
 }
+

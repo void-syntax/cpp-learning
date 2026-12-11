@@ -1,13 +1,15 @@
 ﻿#include <iostream>
 #include <string>
+using namespace std;
 
 struct Book {
-    std::string title;
+    string title;
     int pages;
 };
 
 int main() {
     Book favorite = {"The Little Prince", 96};
-    std::cout << favorite.title << " has " << favorite.pages << " pages." << std::endl;
+    cout << favorite.title << " has " << favorite.pages << " pages." << endl;
     return 0;
 }
+

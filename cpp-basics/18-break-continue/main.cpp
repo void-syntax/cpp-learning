@@ -1,4 +1,5 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
     for (int number = 1; number <= 10; number++) {
@@ -8,8 +9,9 @@ int main() {
         if (number == 7) {
             break;
         }
-        std::cout << number << " ";
+        cout << number << " ";
     }
-    std::cout << std::endl;
+    cout << endl;
     return 0;
 }
+

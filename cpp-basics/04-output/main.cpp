@@ -1,7 +1,9 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
-    std::cout << "Name: Alex" << std::endl;
-    std::cout << "Favorite number: " << 7 << std::endl;
+    cout << "Name: Alex" << endl;
+    cout << "Favorite number: " << 7 << endl;
     return 0;
 }
+

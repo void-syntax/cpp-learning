@@ -1,10 +1,12 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
     int first = 17;
     int second = 5;
-    std::cout << "Sum: " << first + second << std::endl;
-    std::cout << "Remainder: " << first % second << std::endl;
-    std::cout << "Is first larger? " << (first > second) << std::endl;
+    cout << "Sum: " << first + second << endl;
+    cout << "Remainder: " << first % second << endl;
+    cout << "Is first larger? " << (first > second) << endl;
     return 0;
 }
+

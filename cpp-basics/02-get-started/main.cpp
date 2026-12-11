@@ -1,6 +1,8 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
-    std::cout << "My first C++ program is running." << std::endl;
+    cout << "My first C++ program is running." << endl;
     return 0;
 }
+

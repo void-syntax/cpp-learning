@@ -1,10 +1,12 @@
 ﻿#include <iostream>
 #include <string>
+using namespace std;
 
 int main() {
-    std::string firstName = "Sam";
-    std::string lastName = "Lee";
-    std::string fullName = firstName + " " + lastName;
-    std::cout << fullName << " has " << fullName.length() << " characters." << std::endl;
+    string firstName = "Sam";
+    string lastName = "Lee";
+    string fullName = firstName + " " + lastName;
+    cout << fullName << " has " << fullName.length() << " characters." << endl;
     return 0;
 }
+

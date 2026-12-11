@@ -1,9 +1,11 @@
 ﻿#include <iostream>
 #include <string>
+using namespace std;
 
 int main() {
-    std::string name = "Mina";
+    string name = "Mina";
     int age = 18;
-    std::cout << name << " is " << age << " years old." << std::endl;
+    cout << name << " is " << age << " years old." << endl;
     return 0;
 }
+

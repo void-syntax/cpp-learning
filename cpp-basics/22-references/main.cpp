@@ -1,9 +1,11 @@
 ﻿#include <iostream>
+using namespace std;
 
 int main() {
     int score = 10;
     int& scoreReference = score;
     scoreReference = 15;
-    std::cout << "Score: " << score << std::endl;
+    cout << "Score: " << score << endl;
     return 0;
 }
+

@@ -1,9 +1,11 @@
 ﻿#include <iostream>
 #include <cmath>
+using namespace std;
 
 int main() {
     double side = 4.0;
-    std::cout << "Area of a square: " << std::pow(side, 2) << std::endl;
-    std::cout << "Square root of 81: " << std::sqrt(81.0) << std::endl;
+    cout << "Area of a square: " << pow(side, 2) << endl;
+    cout << "Square root of 81: " << sqrt(81.0) << endl;
     return 0;
 }
+
