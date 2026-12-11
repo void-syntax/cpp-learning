@@ -1,3 +1,6 @@
+#include <iostream>
+using namespace std;
+
 // Function to convert Fahrenheit to Celsius
 float toCelsius(float fahrenheit) {
   return (5.0 / 9.0) * (fahrenheit - 32.0);
